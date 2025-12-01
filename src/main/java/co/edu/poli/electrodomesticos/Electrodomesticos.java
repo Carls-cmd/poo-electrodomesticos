@@ -32,7 +32,7 @@ public class Electrodomesticos {
         this.consumoEnergetico = CONSUMO_ENERGETICO_DEF;
     }
     
-    //Constructor con todos los atrivutos
+    //Constructor con todos los atributos
     public Electrodomesticos(double precioBase, double peso, char consumoEnergetico, String color){
         this.precioBase = precioBase;
         this.peso = peso;
